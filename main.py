@@ -1,10 +1,6 @@
 import os
 
-ENTRY = (
-    "300g frozen peas, 50g butter, 30g parmesan. Brown butter 3 min toasty, "
-    "blitz half peas in it silky, fold rest whole 30s, sweet pop, "
-    "snow parmesan: $28 velouté."
-)
+ENTRY = "600ml cream, 150g sugar, 3 lemons: simmer cream+sugar 3 min, off heat stir zest+juice, chill 4h in lemon shells, acid sets it velvety-tart: $18 lemon posset."
 
 
 def main():
